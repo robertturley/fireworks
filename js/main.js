@@ -22,7 +22,7 @@
   let showMode = false;
 
   let lastLaunch = 0;
-  const MIN_LAUNCH_INTERVAL = 750; // ms, throttles held/tapped Space (slower now)
+  const MIN_LAUNCH_INTERVAL = 500; // ms, throttles held/tapped Space (slower now)
   let showTimer = 0;
 
   // Grand finale / end-of-show state.
