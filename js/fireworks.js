@@ -16,7 +16,7 @@
   "use strict";
 
   // >>> Change this to make ALL fireworks bigger or smaller on screen. <<<
-  const EXPLOSION_SCALE = 5.0;
+  const EXPLOSION_SCALE = 7.0;
 
   const GRAVITY = 230; // px/s^2
   const NORMAL_SPREAD = 110; // sideways launch velocity range for regular shots
