@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4th of July Fireworks</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <!-- Heads-up display -->
+  <div id="hud">
+    <div id="show-title">Eric's Fireworks Show</div>
+    <div id="controls-hint">
+      <kbd>Space</kbd> launch &nbsp;·&nbsp; <kbd>M</kbd> mute &nbsp;·&nbsp; <kbd>F</kbd> fullscreen &nbsp;·&nbsp; <kbd>S</kbd> show mode
+    </div>
+  </div>
+
+  <button id="mute-btn" title="Mute (M)" aria-label="Mute">🔊</button>
+
+  <!-- Start overlay: also unlocks the Web Audio context on first gesture -->
+  <div id="start-overlay">
+    <div class="overlay-card">
+      <div class="star-row">★ ★ ★ ★ ★ ★ ★</div>
+      <div class="presents">PRESENTING</div>
+      <h1 class="big-title">Eric's<br /><span class="big-title-line2">Fireworks Show</span></h1>
+      <p class="subtitle">🎆 &nbsp;Happy 4<sup>th</sup> of July&nbsp; 🎆</p>
+      <ul class="legend">
+        <li><span class="dot red"></span> Red launcher</li>
+        <li><span class="dot white"></span> White launcher</li>
+        <li><span class="dot blue"></span> Blue launcher</li>
+        <li><span class="dot special"></span> Special (flags &amp; patterns)</li>
+      </ul>
+      <button id="start-btn">Press Space or Click to Begin</button>
+      <p class="fine-print">Space launches from whichever launcher the figure is standing at.</p>
+    </div>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/fireworks.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
